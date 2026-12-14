@@ -1,0 +1,12 @@
+k=3 table=145237689 mass=6720 standard=0 mode=0
+k=3 table=147258369 mass=6426 standard=1 mode=0
+k=3 table=123456789 mass=509760 standard=1 mode=1
+k=3 total=3628800 sample_mass=3628800 standard=3612960 configurations=47 nonstandard=5 errors=0
+k=4 table=12637845a9bc mass=974144 standard=0 mode=0
+k=4 table=15926a37b48c mass=123576 standard=1 mode=0
+k=4 table=123456789abc mass=88623936 standard=1 mode=1
+k=4 total=1964655000 sample_mass=1964655000 standard=1936294360 configurations=655 nonstandard=193 errors=0
+k=5 table=123456789abcdef mass=8565015168 standard=1 mode=1
+k=5 table=1234567ab89dcef mass=81077040 standard=0 mode=0
+k=5 table=16b27c38d49e5af mass=1387968 standard=1 mode=0
+k=5 total=617876138880 sample_mass=617876138880 standard=599473919964 configurations=12019 nonstandard=6013 errors=0

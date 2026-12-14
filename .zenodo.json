@@ -1,0 +1,20 @@
+{
+  "title": "Random Labeled Chip-Firing on Stars and the Odd Line: Counterexamples to Star Conjecture 6.1, Exact Laws, and New Reachable Counts",
+  "description": "Proofs and reproducible verification code for labeled chip-firing on star graphs (arXiv:2510.27082) and the odd line (arXiv:1612.06816). Disproves both aggregate and pairwise readings of the final clause of Conjecture 6.1 for three chips per branch across all three natural randomization protocols, establishes the exact two-column star law 2^c / binom(2k,k), proves the sorted outcome is the unique mode on the odd line for n >= 5 under all three HMP protocols, reports a Figure 5 counting erratum in arXiv:2510.27082, and provides exact reachable counts a(7)=6,941 (15 chips) and a(8)=17,009 (17 chips) for OEIS A282901.",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Perera, Praveen"
+    }
+  ],
+  "keywords": [
+    "chip-firing",
+    "labeled chip-firing",
+    "standard Young tableaux",
+    "star graphs",
+    "combinatorics",
+    "OEIS A282901"
+  ],
+  "license": "cc-by-4.0"
+}

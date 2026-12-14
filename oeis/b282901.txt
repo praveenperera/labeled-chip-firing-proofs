@@ -1,0 +1,13 @@
+# A282901: Number of permutations of {1..2n+1} reachable by labeled chip-firing on Z
+# n = 0..4 from OEIS A282901 (Hopkins, McConville, Propp 2017)
+# n = 5..6 confirmed independently (previously staged in Zenodo 21943838)
+# n = 7..8 computed by exact CUDA layer search and reverse-recurrence projection closure
+0 1
+1 3
+2 12
+3 54
+4 232
+5 819
+6 2555
+7 6941
+8 17009

@@ -1,0 +1,30 @@
+k=3 total=3628800 sample_mass=3628800 standard=3612960 configurations=47 nonstandard=5 errors=0
+k=3 table=145237689 mass=6720 standard=0 mode=0
+k=3 table=147258369 mass=6426 standard=1 mode=0
+k=3 table=123456789 mass=509760 standard=1 mode=1
+s=0 non=96 std=90
+s=1 non=624 std=210
+s=2 non=280 std=218
+s=3 non=0 std=84
+k=6 total=2695999552646400 sample_mass=2695999552646400 standard=2562507704933444 configurations=270023 nonstandard=182507 errors=0
+k=6 table=fce84a96c mass=219067764 standard=1 mode=0
+k=6 table=249244542dd1 mass=11125020090240 standard=1 mode=1
+k=6 table=119244543591 mass=99050816736 standard=0 mode=0
+table=119244543591 row=1 entries=1,2,3
+table=fce84a96c row=1 entries=1,7,13
+table=249244542dd1 row=1 entries=1,2,3
+table=119244543591 row=2 entries=4,5,6
+table=fce84a96c row=2 entries=2,8,14
+table=249244542dd1 row=2 entries=4,5,6
+table=119244543591 row=3 entries=7,8,9
+table=fce84a96c row=3 entries=3,9,15
+table=249244542dd1 row=3 entries=7,8,9
+table=119244543591 row=4 entries=10,13,14
+table=fce84a96c row=4 entries=4,10,16
+table=249244542dd1 row=4 entries=10,11,12
+table=119244543591 row=5 entries=11,12,16
+table=fce84a96c row=5 entries=5,11,17
+table=249244542dd1 row=5 entries=13,14,15
+table=119244543591 row=6 entries=15,17,18
+table=fce84a96c row=6 entries=6,12,18
+table=249244542dd1 row=6 entries=16,17,18
